@@ -62,6 +62,30 @@ print("Average time for each makeup style:")
 for row in cursor.fetchall():
     print(row[0], ":", round(row[1], 2), "minutes")
 
+cursor.execute("""
+SELECT Occasion, AVG(TimeSpentMinutes)
+FROM makeup_log
+GROUP BY Occasion
+ORDER BY AVG(TimeSpentMinutes) DESC
+""")
+
+print("Average makeup time for each occasion:")
+
+for row in cursor.fetchall():
+    print(row[0], ":", round(row[1], 2), "minutes")
+
+cursor.execute("""
+SELECT Date, MakeupType, SatisfactionRating
+FROM makeup_log
+WHERE SatisfactionRating = 5
+ORDER BY Date
+""")
+
+print("Makeup sessions with a satisfaction rating of 5:")
+
+for row in cursor.fetchall():
+    print(row)
+
 conn.close()
 
 print("Makeup data added successfully")
