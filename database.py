@@ -39,7 +39,6 @@ conn.commit()
 cursor.execute("SELECT COUNT(*) FROM makeup_log")
 print("Total makeup records:", cursor.fetchone()[0])
 
-
 cursor.execute("SELECT * FROM makeup_log")
 
 for row in cursor.fetchall():
@@ -50,6 +49,18 @@ cursor.execute("SELECT AVG(TimeSpentMinutes) FROM makeup_log")
 average = cursor.fetchone()[0]
 
 print("Average makeup time:", round(average, 2), "minutes")
+
+cursor.execute("""
+SELECT MakeupType, AVG(TimeSpentMinutes)
+FROM makeup_log
+GROUP BY MakeupType
+ORDER BY AVG(TimeSpentMinutes) DESC
+""")
+
+print("Average time for each makeup style:")
+
+for row in cursor.fetchall():
+    print(row[0], ":", round(row[1], 2), "minutes")
 
 conn.close()
 
