@@ -66,11 +66,11 @@ The project uses three Python files.
 
 ### Interactive Menu
 
-![Interactive Menu](images/menu.png)
+![Interactive Menu](data/images/menu.png)
 
 ### Makeup Analysis Graph
 
-![Makeup Graph](images/makeup_graph.png)
+![Makeup Graph](dataimages/makeup_graph.png)
 
 ## Findings
 
