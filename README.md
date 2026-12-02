@@ -35,11 +35,11 @@ I regularly uploaded my changes to GitHub so there is a record of how my dataset
 
 **CSV records entered in VS Code**
 
-![Data Collection](desktop/data_collection.png)
+![Data Collection](data/images/data_collection.png)
 
 **GitHub commit history**
 
-![GitHub Commits](desktop/data_commits.png)
+![GitHub Commits](data/images/data_commits.png)
 
 ## Instructions for Use
 
