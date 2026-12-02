@@ -70,7 +70,7 @@ The project uses three Python files.
 
 ### Makeup Analysis Graph
 
-![Makeup Graph](dataimages/makeup_graph.png)
+![Makeup Graph](data/images/makeup_graph.png)
 
 ## Findings
 
