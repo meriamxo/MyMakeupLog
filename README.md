@@ -12,52 +12,121 @@
 |---|---|---|---|
 | Date | Date | YYYY-MM-DD | Date of the makeup session |
 | MakeupType | Text | Category | Natural Glam or Full Glam |
-| TimeSpentMinutes | Integer | Minutes | Measure with a timer |
-| ProductsUsed | Integer | Number of products | Count distinct products used |
-| Occasion | Text | Category | College, work, going out or home |
-| SatisfactionRating | Integer | Scale of 1 to 5 | Rate my finished makeup look |
+| TimeSpentMinutes | Integer | Minutes | Time taken to complete my makeup |
+| ProductsUsed | Integer | Number of products | Count the products used |
+| Occasion | Text | Category | College, Work or Going Out |
+| SatisfactionRating | Integer | Scale of 1–5 | Rate how satisfied I am with my makeup |
 
 ## Description of the Project
 
-For this assignment, I have chosen to track my personal makeup habits. I enjoy doing my makeup everyday and I want to find out how my makeup routine changes depending on the occasion and the type of look I choose.
+For this assignment, I chose to track my personal makeup habits. I wanted to find out how much time I spend doing different makeup looks, whether the occasion makes a difference, and which style I prefer.
 
-Each time I do my makeup, I will record the style, how long it takes, the number of products I use, the occasion, and how satisfied I am with the result.
+I collected my own data and stored it in a CSV file. I used Python and SQLite to store the records in a database, pandas to analyse the information, and matplotlib to create graphs.
 
-I will collect the data myself and record it in a CSV file. I will then use Python to analyse the results and create charts.
+I also created an interactive menu so users can view the records, see averages, display graphs and add new makeup sessions.
 
 ## Data Collection
 
-I will measure the time using a timer and count the different products I use. I will rate each finished look from 1 to 5.
+I recorded my makeup information manually in a CSV file using Visual Studio Code. For each session, I recorded the date, makeup type, time spent, products used, occasion and satisfaction rating.
 
-I will record at least 20 real makeup sessions and regularly update the CSV file on GitHub. I will not invent data for missed days.
+I regularly uploaded my changes to GitHub so there is a record of how my dataset developed.
+
+### Evidence of Data Collection
+
+**CSV records entered in VS Code**
+
+![Data Collection](images/data_collection.png)
+
+**GitHub commit history**
+
+![GitHub Commits](images/data_commits.png)
 
 ## Instructions for Use
 
-To be completed when the Python application is developed.
+1. Download or clone the GitHub repository.
+2. Open the MyMakeupLog folder in VS Code.
+3. Make sure Python is installed.
+4. Install pandas and matplotlib using `python -m pip install pandas matplotlib`.
+5. Run `python database.py` to load the CSV records into SQLite.
+6. Run `python main.py` to open the interactive menu.
+7. Enter a menu option to view the makeup records, calculate averages, display graphs or add a new record.
+8. Select option 8 to exit.
+
+To run the analysis separately, use `python analysis.py`.
 
 ## How It Works
 
-I plan to use Python, SQLite, pandas and matplotlib to store, analyse and visualise my makeup data.
+The project uses three Python files.
+
+**database.py:** Creates the SQLite table, reads the CSV file, checks for invalid data and loads the valid records into the database. It also runs SQL queries to calculate averages and display information.
+
+**analysis.py:** Uses pandas to analyse the makeup data and matplotlib to create graphs.
+
+**main.py:** Provides an interactive menu where users can view records, compare makeup styles, check satisfaction ratings, display graphs and enter new makeup sessions.
+
+### Interactive Menu
+
+![Interactive Menu](images/menu.png)
+
+### Makeup Analysis Graph
+
+![Makeup Graph](images/makeup_graph.png)
 
 ## Findings
 
-To be completed after analysing the collected data.
+These findings are based on the 22 makeup sessions recorded between 3 November and 1 December 2026.
+
+### 1. Which makeup style takes the longest?
+
+Full Glam took an average of **27.94 minutes**, compared with **7 minutes** for Natural Glam.
+
+This shows that Full Glam takes considerably longer to complete.
+
+### 2. Does the occasion affect makeup time?
+
+The average makeup times were:
+
+- College: 26.88 minutes
+- Going Out: 21.43 minutes
+- Work: 20.71 minutes
+
+In my recorded sessions, I spent the most time doing my makeup for college.
+
+### 3. Which makeup style has the highest satisfaction rating?
+
+Full Glam had an average satisfaction rating of **4.47 out of 5**, while Natural Glam had an average of **2.4 out of 5**.
+
+Based on my ratings, I was generally more satisfied with Full Glam.
+
+### Limitations
+
+My dataset contains more Full Glam sessions than Natural Glam sessions, which makes the comparison less balanced.
+
+The results also describe my personal makeup habits and may not apply to other people.
 
 ## List of Files in the Project
 
-| File | Source |
+| File | Purpose |
 |---|---|
 | README.md | Project documentation |
-| data/makeup_log.csv | Personally collected data (planned) |
+| data/makeup_log.csv | Manually recorded makeup data |
+| database.py | SQLite database creation and SQL queries |
+| analysis.py | pandas analysis and matplotlib graphs |
+| main.py | Interactive Python application |
+| makeup.db | SQLite database |
+| images/ | Screenshots and evidence |
 
 ## References
 
-To be added if external resources are used.
+- [Data Centric Programming Assignment 2026](https://github.com/skooter500/dcp26-assignment)
+- [Python Documentation](https://docs.python.org/3/)
+- [pandas Documentation](https://pandas.pydata.org/docs/)
+- [Matplotlib Documentation](https://matplotlib.org/stable/)
 
 ## What I Am Most Proud Of
 
-To be completed at the end of the assignment.
+*Complete this section in your own words. Describe the part of the application you are most proud of and why.*
 
 ## What I Learned
 
-To be completed at the end of the assignment.
+*Complete this section in your own words. Explain what you learned about Python, SQLite, data analysis and GitHub while completing the project.*
