@@ -125,8 +125,8 @@ The results also describe my personal makeup habits and may not apply to other p
 
 ## What I Am Most Proud Of
 
-*Complete this section in your own words. Describe the part of the application you are most proud of and why.*
+I am most proud of creating my own Python application using data that I collected myself. At first, I was only recording my makeup information in a CSV file, but I managed to turn it into a working program using SQLite, pandas and matplotlib. I am especially proud of the interactive menu because it allows users to view records, compare makeup styles, see graphs and add new makeup sessions. It was also interesting to see how my own data could be used to find patterns in my makeup routine.
 
 ## What I Learned
 
-*Complete this section in your own words. Explain what you learned about Python, SQLite, data analysis and GitHub while completing the project.*
+During this assignment, I learned how to collect and organise data in a CSV file and use Python to store it in an SQLite database. I also learned how to write SQL queries to calculate averages and group information. Using pandas and matplotlib helped me understand how to analyse data and present the results in graphs. I improved my understanding of GitHub by regularly committing and uploading my work. One challenge was getting different parts of the program to work together, but testing the code step by step helped me understand how everything works.
